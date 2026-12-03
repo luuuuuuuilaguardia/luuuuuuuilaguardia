@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">Full-stack, IoT, and security</title>
+  <desc id="desc">A dark, minimal banner with a custom code-inspired illustration.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111d2b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#238636" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#238636" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8b949e" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="220" rx="18" fill="url(#grid)"/>
+  <circle cx="1020" cy="106" r="205" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="218" rx="17" fill="none" stroke="#30363d"/>
+  <text x="64" y="77" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3">FOCUS AREAS</text>
+  <text x="64" y="124" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="600">Full-stack / IoT / Security</text>
+  <text x="64" y="160" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">Building useful products from idea to deployment.</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="m930 78-22 22 22 22" stroke="#7ee787"/>
+    <path d="m1056 78 22 22-22 22" stroke="#7ee787"/>
+    <path d="m1010 67-28 66" stroke="#79c0ff"/>
+    <circle cx="908" cy="100" r="5" fill="#7ee787" stroke="none"/>
+    <circle cx="1078" cy="100" r="5" fill="#7ee787" stroke="none"/>
+  </g>
+  <path d="M902 157h182" stroke="#30363d" stroke-width="1"/>
+  <circle cx="916" cy="177" r="3" fill="#7ee787"/>
+  <circle cx="934" cy="177" r="3" fill="#79c0ff"/>
+  <circle cx="952" cy="177" r="3" fill="#d2a8ff"/>
+</svg>
