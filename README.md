@@ -2,7 +2,7 @@
 
 # Luis Gabriel Laguardia
 
-Software developer and cybersecurity enthusiast.
+Software Engineer • 10x Hackathon Winner • Blockchain • Founder |  Building technology that moves people forward
 
 ### GitHub activity
 
