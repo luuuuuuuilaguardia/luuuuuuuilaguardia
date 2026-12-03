@@ -1,4 +1,4 @@
-![Full-stack, IoT, and security](./profile-banner.svg)
+![Software Engineer, 10x Hackathon Winner, Blockchain, Founder - Building technology that moves people forward](./profile-banner.svg)
 
 # Luis Gabriel Laguardia
 
