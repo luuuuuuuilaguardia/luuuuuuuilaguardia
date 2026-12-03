@@ -14,7 +14,3 @@ Software Engineer • 10x Hackathon Winner • Blockchain • Founder |  Buildin
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=luuuuuuuilaguardia&hide_border=true&theme=github-dark-blue" alt="GitHub contribution streak" />
 </div>
-
-### Find me
-
-[Portfolio](https://luislaguardia.vercel.app) · [LinkedIn](https://www.linkedin.com/in/devluislaguardia)
