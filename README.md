@@ -1,9 +1,5 @@
 ![Software Engineer, 10x Hackathon Winner, Blockchain, Founder - Building technology that moves people forward](./profile-banner.svg)
 
-# Luis Gabriel Laguardia
-
-Software Engineer • 10x Hackathon Winner • Blockchain • Founder |  Building technology that moves people forward
-
 ### GitHub activity
 
 <div align="center">
